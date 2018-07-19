@@ -1,0 +1,1 @@
+Bagi yang membutuhkan perubahan (revisi) ini, silakan PM atau WA (lihat [disini](https://github.com/YanuarPrijadi66/isian/blob/master/README.md))
